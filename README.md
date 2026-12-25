@@ -1,2 +1,7 @@
-# anime-feature-extraction
-Feature extraction and exploratory data analysis on the anime dataset using Python and Pandas in Jupyter Notebook.
+# Anime Feature Extraction
+
+This project explores the `anime.csv` dataset and performs feature extraction and analysis using Python and Pandas in Jupyter Notebook.
+
+## Files Included
+- `FeatureExtraction.ipynb`: Jupyter Notebook with data exploration and feature extraction.
+- `anime.csv`: The anime dataset used for the analysis (Rank, Title, Score, etc.).
